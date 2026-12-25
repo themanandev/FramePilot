@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '8.8.2' }
+android {
+ namespace 'in.manan.framepilot'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'in.manan.framepilot.balance'
+  minSdk 29
+  targetSdk 35
+  versionCode 11
+  versionName '0.5.3'
+ }
+}
