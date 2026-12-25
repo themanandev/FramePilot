@@ -1,5 +1,7 @@
 # FramePilot Balance
 
+[![Download APK](https://img.shields.io/badge/Download-Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/themanandev/FramePilot/releases/download/v0.5.3/FramePilot-Balance-0.5.3.apk)
+
 **Android only · Android 10+ · Java · Camera2 · Prototype 0.5.3**
 
 FramePilot is a portrait camera that can choose a tighter crop and trigger the shutter for you. It scores candidate frames on your phone using visual balance, subject separation, clipping and clutter. It works offline without an account.
